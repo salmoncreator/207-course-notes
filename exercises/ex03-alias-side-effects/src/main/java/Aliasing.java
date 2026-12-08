@@ -39,7 +39,9 @@ public class Aliasing {
      * @param amount the value to add to each element
      */
     public static void addInPlace(int[] arr, int amount) {
-        // TODO: complete
+        for (int i = 0; i < arr.length; i++) { // use for loop to mutate arr
+            arr[i] += amount;
+        }
     }
 
     /**
@@ -51,7 +53,10 @@ public class Aliasing {
      * @return a new array of the same length, each element increased by amount
      */
     public static int[] addCopy(int[] arr, int amount) {
-        // TODO: complete
-        return new int[1];
+        int[] result = new int[arr.length]; // create a new array with the same length as result
+        for (int i = 0; i < result.length; i++) {
+            result[i] = arr[i] + amount; // use for loop to modify the new result array
+        }
+        return result;
     }
 }
